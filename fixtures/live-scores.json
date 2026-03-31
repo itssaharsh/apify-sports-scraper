@@ -1,0 +1,35 @@
+{
+  "source": "fixture",
+  "matches": [
+    {
+      "league": "Premier League",
+      "homeTeam": "Arsenal",
+      "awayTeam": "Liverpool",
+      "homeScore": 1,
+      "awayScore": 1,
+      "minute": 72,
+      "status": "LIVE",
+      "timestamp": "2026-03-31T12:00:00.000Z"
+    },
+    {
+      "league": "La Liga",
+      "homeTeam": "Barcelona",
+      "awayTeam": "Atletico Madrid",
+      "homeScore": 2,
+      "awayScore": 1,
+      "minute": 84,
+      "status": "LIVE",
+      "timestamp": "2026-03-31T12:00:30.000Z"
+    },
+    {
+      "league": "Serie A",
+      "homeTeam": "Inter",
+      "awayTeam": "Milan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "minute": 38,
+      "status": "LIVE",
+      "timestamp": "2026-03-31T12:01:00.000Z"
+    }
+  ]
+}

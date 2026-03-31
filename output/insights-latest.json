@@ -1,0 +1,28 @@
+{
+  "success": true,
+  "generatedAt": "2026-03-31T16:58:54.447Z",
+  "insightCount": 3,
+  "insights": [
+    {
+      "fixture": "Arsenal vs Liverpool",
+      "score": "1-1",
+      "minute": 72,
+      "category": "normal",
+      "recommendation": "No action"
+    },
+    {
+      "fixture": "Barcelona vs Atletico Madrid",
+      "score": "2-1",
+      "minute": 84,
+      "category": "late-close-game",
+      "recommendation": "Send high-priority notification"
+    },
+    {
+      "fixture": "Inter vs Milan",
+      "score": "0-0",
+      "minute": 38,
+      "category": "normal",
+      "recommendation": "No action"
+    }
+  ]
+}

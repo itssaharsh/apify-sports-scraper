@@ -1,0 +1,24 @@
+{
+  "name": "apify-sports-scraper",
+  "version": "1.0.0",
+  "description": "Live sports score scraper with Apify and Crawlee",
+  "main": "src/run-live-scraper.js",
+  "scripts": {
+    "scrape:live": "node src/run-live-scraper.js",
+    "build:insights": "node src/build-insights.js",
+    "article:docx": "pandoc article/ARTICLE.md -o article/ARTICLE.docx"
+  },
+  "keywords": [
+    "apify",
+    "crawlee",
+    "sports",
+    "scraping",
+    "live-scores"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "apify": "^3.1.0",
+    "crawlee": "^3.7.0"
+  }
+}
